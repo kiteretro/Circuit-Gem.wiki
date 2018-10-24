@@ -18,6 +18,6 @@
 * [Circuit Gem Vx.x](https://github.com/kiteretro/Circuit-Sword/wiki/Circuit-Gem-Vx.x)
 ## Build Guides
 ### Electronics Setup
-* [Circuit Gem Electronics Setup](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem---Electronics-Guide)
+* [Circuit Gem Electronics Setup](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Electronics-Guide)
 ### Case Modding
 * [Guide](https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide)
