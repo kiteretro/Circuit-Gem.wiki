@@ -19,6 +19,6 @@
 ## Build Guides
 ### Electronics Setup
 * [Circuit Gem Electronics Setup](wiki/Circuit-Gem-Electronics-Guide)
-* [Battery Connector Mod Guide](wiki/Circuit-Gem-Battery-Connector)
+* [Battery Connector Mod](wiki/Circuit-Gem-Battery-Connector)
 ### Case Modding
 * [Assembly Guide](wiki/Case-Mod-Guide)
