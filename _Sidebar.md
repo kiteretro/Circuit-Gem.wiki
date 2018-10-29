@@ -1,21 +1,21 @@
 # [WIKI HOME PAGE](https://github.com/kiteretro/Circuit-Gem/wiki)
 ## Getting Started
 * [How to build - A step by step](wiki/Step-by-Step-Build)
-* [Order FAQ]()
-* [Technical FAQ]()
-* [Known Issues]()
-* [Mode Button Shortcut Keys]()
+* Order FAQ
+* Technical FAQ
+* Known Issues
+* Mode Button Shortcut Keys
 ## Troubleshooting
-* [Running in 'TESTER' mode]()
-* [Troubleshooting (WiFi/LCD/Power/USB)]()
+* Running in 'TESTER' mode
+* Troubleshooting (WiFi/LCD/Power/USB)
 ## Software Setup
-* [Flashing software onto the Pi Zero]()
-* [Updating the software]()
+* Flashing software onto the Pi Zero
+* Updating the software
 ## Tweaks
-* [Confiure HUD]()
-* [Configure input for PICO-8]()
+* Confiure HUD]()
+* Configure input for PICO-8
 ## Hardware (PCBs)
-* [Circuit Gem Vx.x]()
+* Circuit Gem Vx.x
 ## Build Guides
 ### Electronics Setup
 * [Circuit Gem Electronics Setup](wiki/Circuit-Gem-Electronics-Guide)
