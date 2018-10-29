@@ -1,0 +1,1 @@
+![](IMAGES/GEM_MODE_1.jpg)
