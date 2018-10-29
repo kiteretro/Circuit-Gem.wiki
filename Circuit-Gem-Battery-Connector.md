@@ -1,7 +1,7 @@
 # Adding a connector to the battery
-Typically small LiPo batteries don't come with any connector but instead have short wires pre-attached. It is possible to solder these directly the to Circuit Gem battery contacts, however a better solution is to change these wires for the included 2pin JST cable for easy removal/upgrade/maintenance.
+Typically, small LiPo batteries don't come with any connector but instead have short wires pre-attached. It is possible to solder these directly the to Circuit Gem battery contacts, however, a better solution is to change these wires for the included 2pin JST cable for easy removal/upgrade/maintenance.
 
-While it is possible to just solder to the ends of the existing battery wires (where you MUST use heatshrink or something similar) it is a much better/stronger job to replace the entire wire, and luckily it isn't too difficult!
+While it is possible to just solder to the ends of the existing battery wires (where you MUST use heatshrink or something similar) it is a much better/stronger job to replace the entire wire, and luckily it isn't too difficult, so long as you are careful!
 
 # CAUTION
 ```diff
