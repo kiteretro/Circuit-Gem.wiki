@@ -1,5 +1,3 @@
-# Technical FAQ
-
 ## What size is the screen on the Circuit Gem?
 
 The screen is a 240x240 pixel, 1.54" diagonal TFT display driven by SPI
