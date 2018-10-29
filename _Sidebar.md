@@ -2,7 +2,7 @@
 ## Getting Started
 * [How to build - A step by step](https://github.com/kiteretro/Circuit-Gem/wiki/Step-by-Step-Build)
 * Order FAQ
-* Technical FAQ
+* [Technical FAQ](https://github.com/kiteretro/Circuit-Gem/wiki/Technical-FAQ)
 * Known Issues
 * Mode Button Shortcut Keys
 ## Troubleshooting
