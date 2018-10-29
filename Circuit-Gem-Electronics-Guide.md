@@ -41,6 +41,14 @@ Removal is done with a heatgun, flux, and fresh solder on the connectors/pads (w
 
 ## 3. Soldering the Pi to the board
 
+Attaching the Pi is done by clamping it to the main board and soldering through the holes in the Pi. The idea is that the solder will melt down the holes and out the other end (where the Circuit Gem PCB is) and make contact with the PCB contacts (melting and joining to them).
+
+Similar projects like the `Super AIO` and the `MintyPi` use the same method.
+
+It is not the simplest of methods, and requires good solder and a correct temperature iron. You should also use flux (e.g. `tacky flux` is my favorite) and lightly pre-tin the solder pads on the Circuit Gem. Each pin will need to be carefully soldered one by one and the iron held onto the solder hole for at least 10 seconds to get the solder to melt all the way down.
+
+If you have a heat gun, this can make the job a LOT easier, and is what I use every time. After soldering, apply flux to the top and slowly go over with a heatgun watching for the solder to melt (it goes really shiny) and in some cases you see the solder get pulled in to the hole (successfully wicking down to the contact below).
+
 Prepare the solder pads
 ![](IMAGES/GEM_3.jpg)
 
