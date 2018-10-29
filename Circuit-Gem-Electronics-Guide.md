@@ -32,6 +32,8 @@ _Top and bottom_
 
 The first thing you should do is check that the board is safe and powers up without issue without anything connected. We can do this using ONLY the Circuit Gem PCB and a USB micro cable. DO NOT connect the Pi up yet, or battery, or LCD, or **anything** else up to it yet.
 
+1. TODO STEPS
+
 ## 2. OPTIONAL: Remove components from the Pi
 
 In order to fit a bigger battery, you can remove a few components from the Pi to make it thinner. THIS IS COMPLETELY OPTIONAL. Without doing this, you can still easily fit a 450mAh battery in no problem. With the mod you can go up to 850mAh.
@@ -74,8 +76,7 @@ _Completed soldering_
 ![](IMAGES/GEM_6.jpg)
 
 ## 4. First boot
-Now that basic power looks good, you can proceed to insert the Compute Module into the holder, insert a flashed SD, and connect up the back board:
-
+Insert pre-imaged SD, add battery/USB, power on.
 
 ## 5. Next steps
 Now that the electronics are tested to be working, the only extra things you might want to do are the back buttons as these require soldering to complete. Most likely you'll want to assemble it into your case!
