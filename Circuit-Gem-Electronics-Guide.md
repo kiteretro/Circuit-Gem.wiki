@@ -81,6 +81,8 @@ _Solder through the main holes_
 _Completed soldering_
 ![](IMAGES/GEM_6.jpg)
 
+5. Solder the speaker
+
 ## 4. First boot
 Insert pre-imaged SD, add battery/USB, power on.
 
