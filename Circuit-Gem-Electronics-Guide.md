@@ -28,7 +28,7 @@ The following are required in order to full complete your build:
 * Battery (see section below for recommended batteries)
 * Micro USB cable
 * Micro SD card
-* (Optional): Tactile back buttons
+* (Optional): Tactile back buttons (Note: the software allows you to switch the 'START/SELECT' buttons to become 'X/Y', which means it is possible to have everything mapped without adding extra buttons (because 'START/SELECT' are used a lot less frequently))
 
 # Batteries
 Without unsoldering anything from the Pi, you can use a 450mAh comfortably, the following battery codes (search these into Aliexpress) will yield you results:
