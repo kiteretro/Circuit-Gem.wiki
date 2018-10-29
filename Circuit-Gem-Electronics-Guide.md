@@ -1,0 +1,66 @@
+# Overview
+This small guide will walk you through the basic steps of how the electronics work for the Circuit Gem. The actual plastic hardware case used is pretty much open ended and entirely up to you, but there are guides on the right hand menu that will help in those areas. This section is specifically about the board and electronics.
+
+# BATTERY POLARITY WARNING
+```diff
+- PLUGGING THE BATTERY IN THE WRONG WAY ROUND WILL CAUSE THE CHARGER TO BURN OUT
+```
+BEFORE plugging in a battery, check that the RED cable meets to the "+" of the connector, and the BLACK cable meets to the "-" of the connector. Plugging a cable in with the incorrect polarity will destroy the charging part of the Circuit Gem and this is not covered under the 30 day warranty.
+
+# Tools Needed
+The following would be REALLY useful to have, and I would not recommend to continue without them:
+* Kapton tape (electrical tape is NOT good enough)
+* Double sided sticky tape
+* Double sided foam tape
+* Screwdrivers/tools
+* Digital Multimeter (seriously, they're cheap, I recommend on a budget the ANENG AN8008)
+* Soldering iron
+* USB micro Cable
+* Dremel/rotary tool
+* Files, drills, etc
+* Sharp knife
+
+# The Main Board
+
+![](IMAGES/GEM_0.jpg)
+
+# Electronics Guide
+## 1. Basic sanity check
+
+The first thing you should do is check that the board is safe and powers up without issue without anything connected. We can do this using ONLY the Circuit Gem PCB and a USB micro cable. DO NOT connect the Pi up yet, or battery, or LCD, or **anything** else up to it yet.
+
+## 2. OPTIONAL: Remove components from the Pi
+
+In order to fit a bigger battery, you can remove a few components from the Pi to make it thinner. THIS IS COMPLETELY OPTIONAL. Without doing this, you can still easily fit a 450mAh battery in no problem. With the mod you can go up to 850mAh.
+
+Removal is done with a heatgun, flux, and fresh solder on the connectors/pads (without adding fresh solder, it's very hard to remove).
+
+![](IMAGES/PI_DESOLDER_1.jpg)
+
+![](IMAGES/GEM_4.jpg)
+
+## 3. Soldering the Pi to the board
+
+Prepare the solder pads
+![](IMAGES/GEM_3.jpg)
+
+Identify USB pads
+![](IMAGES/GEM_USB_1.jpg)
+
+Place Pi and solder to the USB pads
+![](IMAGES/GEM_USB_2.jpg)
+
+Solder through the main holes
+![](IMAGES/GEM_5.jpg)
+
+Completed soldering
+![](IMAGES/GEM_6.jpg)
+
+## 4. First boot
+Now that basic power looks good, you can proceed to insert the Compute Module into the holder, insert a flashed SD, and connect up the back board:
+
+
+## 5. Next steps
+Now that the electronics are tested to be working, the only extra things you might want to do are the back buttons as these require soldering to complete. Most likely you'll want to assemble it into your case!
+
+Case modding: https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide
