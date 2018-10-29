@@ -35,11 +35,15 @@ The first thing you should do is check that the board is safe and powers up with
 
 In order to fit a bigger battery, you can remove a few components from the Pi to make it thinner. THIS IS COMPLETELY OPTIONAL. Without doing this, you can still easily fit a 450mAh battery in no problem. With the mod you can go up to 850mAh.
 
+<details>
+<summary>Click to expand</summary>
+
 Removal is done with a heatgun, flux, and fresh solder on the connectors/pads (without adding fresh solder, it's very hard to remove).
 
 ![](IMAGES/PI_DESOLDER_1.jpg)
 
 ![](IMAGES/GEM_4.jpg)
+</details>
 
 ## 3. Soldering the Pi to the board
 
