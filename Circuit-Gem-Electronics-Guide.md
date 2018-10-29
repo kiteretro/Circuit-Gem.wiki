@@ -32,7 +32,10 @@ _Top and bottom_
 
 The first thing you should do is check that the board is safe and powers up without issue without anything connected. We can do this using ONLY the Circuit Gem PCB and a USB micro cable. DO NOT connect the Pi up yet, or battery, or LCD, or **anything** else up to it yet.
 
-1. TODO STEPS
+1. Plug in Micro USB (LED xx will be on)
+2. Turn on power switch (LED xx will be on)
+3. Plug in battery ONLY (LED xx will be on)
+4. Plug in Micro USB AND battery (LED xx will be on)
 
 ## 2. OPTIONAL: Remove components from the Pi
 
