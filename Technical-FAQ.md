@@ -1,3 +1,7 @@
+## What Pi should I use with the Circuit Gem?
+
+You can use a Raspberry Pi Zero or Raspberry Pi Zero W with the Circuit Gem. The Raspberry Pi Zero WH will work but is not recommended, as it requires the careful removal of the pre-soldered GPIO header first.
+
 ## What size is the screen on the Circuit Gem?
 
 The screen is a 240x240 pixel, 1.54" diagonal TFT display driven by SPI
@@ -5,6 +9,15 @@ The screen is a 240x240 pixel, 1.54" diagonal TFT display driven by SPI
 ## How is button input managed on the Circuit Gem?
 
 The buttons are mapped to GPIO inputs on the Pi. _(exact layout forthcoming)_
+
+## How can I test my inputs once the Pi is soldered to the Circuit Gem?
+
+A series of marked test points, labeled A-Z (plus 2X and 2Y) are on the front of the PCB. 
+
+![](IMAGES/GEM_0.jpg)
+
+Using these test points, you can test connectivity to the Pi for each button input per the table below:
+_(insert table of input mappings here)_
 
 ## How do I fit a larger battery inside the Circuit Gem?
 
