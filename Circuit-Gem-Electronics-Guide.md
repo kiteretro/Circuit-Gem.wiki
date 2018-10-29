@@ -15,6 +15,7 @@ The following would be REALLY useful to have, and I would not recommend to conti
 * Screwdrivers/tools
 * Digital Multimeter (seriously, they're cheap, I recommend on a budget the ANENG AN8008)
 * Soldering iron
+* Hot air reflow gun (not required, but makes it a lot easier)
 * USB micro Cable
 * Dremel/rotary tool
 * Files, drills, etc
