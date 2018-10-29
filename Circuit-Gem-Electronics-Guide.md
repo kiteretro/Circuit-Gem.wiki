@@ -40,10 +40,10 @@ The following are required in order to full complete your build:
 
 # Batteries
 Without unsoldering anything from the Pi, you can use a 450mAh comfortably, the following battery codes (search these into Aliexpress) will yield you results:
-* "403035" - 450mAh
+* "[403035](https://www.aliexpress.com/wholesale?SearchText=403035)" - 450mAh
 
 If you follow the parts removal from the Pi to make it as thin as possible, the following battery codes (search these on Aliexpress) will yield you results:
-* "482953" - 850mAh
+* "[482953](https://www.aliexpress.com/wholesale?SearchText=482953)" - 850mAh
 
 # The Main Board
 
