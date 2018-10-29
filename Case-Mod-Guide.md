@@ -1,1 +1,3 @@
-![](IMAGES/GEM_MODE_1.jpg)
+# Case Mod Guide
+
+![](IMAGES/GEM_MOD_1.jpg)
