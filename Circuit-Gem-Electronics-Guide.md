@@ -22,6 +22,14 @@ The following would be REALLY useful to have, and I would not recommend to conti
 * Files, drills, etc
 * Sharp knife
 
+# Parts Already Included
+The following parts come with the kit, you can change them out if need be but they are all tested to be working:
+* Circuit Gem main PCB
+* 240x240 high speed IPS LCD (~60fps or so)
+* Speaker with cable
+* Battery cable
+* Back button cable (although adding the buttons is really optional, not for everyone)
+
 # Parts Needed to Complete the Build
 The following are required in order to full complete your build:
 * DC VMU shell (or a customer 3D printed shell of your making)
