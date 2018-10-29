@@ -54,17 +54,23 @@ Attaching the Pi is done by clamping it to the main board and soldering through 
 
 Similar projects like the `Super AIO` and the `MintyPi` use the same method.
 
-It is not the simplest of methods, and requires good solder and a correct temperature iron. You should also use flux (e.g. `tacky flux` is my favorite) and lightly pre-tin the solder pads on the Circuit Gem. Each pin will need to be carefully soldered one by one and the iron held onto the solder hole for at least 10 seconds to get the solder to melt all the way down.
+It is not the simplest of methods, and requires good solder and a correct temperature iron. You should also use flux (e.g. `tacky flux` is my favorite) and lightly pre-tin (I mean really lightly, no solder lumps/balls) the solder pads on the Circuit Gem. Each pin will need to be carefully soldered one by one and the iron held onto the solder hole for at least 10 seconds to get the solder to melt all the way down.
 
 If you have a hot air reflow station, this can make the job a LOT easier, and is what I use every time. After soldering, apply flux to the top and slowly go over with a hot air watching for the solder to melt (it goes really shiny) and in some cases you see the solder get pulled in to the hole (successfully wicking down to the contact below).
 
 A good example is Wermys MintyPi soldering video: https://youtu.be/ux9lXBexw0o?t=745
+
+1. Apply kapton tape around the USB contacts to prevent shorts to GND
+2. Tin the solder pads very slightly. You don't want great big balls of solder, only a tiny bit.
+3. Solder the USB pads
 
 _Prepare the solder pads_
 ![](IMAGES/GEM_3.jpg)
 
 _Identify USB pads_
 ![](IMAGES/GEM_USB_1.jpg)
+
+4. Solder the main through holes of the Pi
 
 _Place Pi and solder to the USB pads_
 ![](IMAGES/GEM_USB_2.jpg)
