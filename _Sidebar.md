@@ -1,6 +1,6 @@
 # [WIKI HOME PAGE](https://github.com/kiteretro/Circuit-Gem/wiki)
 ## Getting Started
-* [How to build - A step by step](wiki/Step-by-Step-Build)
+* [How to build - A step by step](https://github.com/kiteretro/Circuit-Gem/wiki/Step-by-Step-Build)
 * Order FAQ
 * Technical FAQ
 * Known Issues
@@ -18,7 +18,7 @@
 * Circuit Gem Vx.x
 ## Build Guides
 ### Electronics Setup
-* [Circuit Gem Electronics Setup](wiki/Circuit-Gem-Electronics-Guide)
-* [Battery Connector Mod](wiki/Circuit-Gem-Battery-Connector)
+* [Circuit Gem Electronics Setup](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Electronics-Guide)
+* [Battery Connector Mod](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Battery-Connector)
 ### Case Modding
-* [Assembly Guide](wiki/Case-Mod-Guide)
+* [Assembly Guide](https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide)
