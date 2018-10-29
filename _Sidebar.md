@@ -12,7 +12,7 @@
 * Flashing software onto the Pi Zero
 * Updating the software
 ## Tweaks
-* Confiure HUD]()
+* Confiure HUD
 * Configure input for PICO-8
 ## Hardware (PCBs)
 * Circuit Gem Vx.x
