@@ -70,10 +70,10 @@ _Prepare the solder pads_
 _Identify USB pads_
 ![](IMAGES/GEM_USB_1.jpg)
 
-4. Solder the main through holes of the Pi
-
 _Place Pi and solder to the USB pads_
 ![](IMAGES/GEM_USB_2.jpg)
+
+4. Solder the main through holes of the Pi
 
 _Solder through the main holes_
 ![](IMAGES/GEM_5.jpg)
