@@ -35,4 +35,4 @@ Removal is done with a heatgun, flux, and fresh solder on the connectors/pads (w
 
 ## Will it blend?
 
-...that is the question. It is expected that the Circuit Gem **will** blend using a BlendTec blender. Please use appropriate safety gloves, goggles, and do not breathe the dust of the blended PCB/Pi/VMU.  WARNING: Putting any part of your Circuit Gem will void your warranty.
+...that is the question. It is expected that the Circuit Gem **will** blend using a BlendTec blender. Please use appropriate safety gloves, goggles, and do not breathe the dust of the blended PCB/Pi/VMU.  WARNING: Putting any part of your Circuit Gem in any brand of blender will void your warranty.
