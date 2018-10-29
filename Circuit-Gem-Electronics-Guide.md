@@ -13,9 +13,9 @@ The following would be REALLY useful to have, and I would not recommend to conti
 * Double sided sticky tape
 * Double sided foam tape
 * Screwdrivers/tools
-* Digital Multimeter (seriously, they're cheap, I recommend on a budget the ANENG AN8008)
+* Digital Multimeter (seriously, they're cheap, I recommend on a budget the `ANENG AN8008`)
 * Soldering iron
-* Hot air reflow gun (not required, but makes it a lot easier)
+* Hot air reflow station (not required, but makes it a lot easier, e.g. `ATTEN 858D`)
 * Flux (e.g. `tacky flux` is great)
 * USB micro Cable
 * Dremel/rotary tool
@@ -56,7 +56,7 @@ Similar projects like the `Super AIO` and the `MintyPi` use the same method.
 
 It is not the simplest of methods, and requires good solder and a correct temperature iron. You should also use flux (e.g. `tacky flux` is my favorite) and lightly pre-tin the solder pads on the Circuit Gem. Each pin will need to be carefully soldered one by one and the iron held onto the solder hole for at least 10 seconds to get the solder to melt all the way down.
 
-If you have a heat gun, this can make the job a LOT easier, and is what I use every time. After soldering, apply flux to the top and slowly go over with a heatgun watching for the solder to melt (it goes really shiny) and in some cases you see the solder get pulled in to the hole (successfully wicking down to the contact below).
+If you have a hot air reflow station, this can make the job a LOT easier, and is what I use every time. After soldering, apply flux to the top and slowly go over with a hot air watching for the solder to melt (it goes really shiny) and in some cases you see the solder get pulled in to the hole (successfully wicking down to the contact below).
 
 A good example is Wermys MintyPi soldering video: https://youtu.be/ux9lXBexw0o?t=745
 
