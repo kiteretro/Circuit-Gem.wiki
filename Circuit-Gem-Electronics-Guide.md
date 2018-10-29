@@ -22,6 +22,21 @@ The following would be REALLY useful to have, and I would not recommend to conti
 * Files, drills, etc
 * Sharp knife
 
+# Parts Needed to Complete the Build
+The following are required in order to full complete your build:
+* DC VMU shell (or a customer 3D printed shell of your making)
+* Battery (see section below for recommended batteries)
+* Micro USB cable
+* Micro SD card
+* (Optional): Tactile back buttons
+
+# Batteries
+Without unsoldering anything from the Pi, you can use a 450mAh comfortably, the following battery codes (search these into Aliexpress) will yield you results:
+* "403035" - 450mAh
+
+If you follow the parts removal from the Pi to make it as thin as possible, the following battery codes (search these on Aliexpress) will yield you results:
+* "482953" - 850mAh
+
 # The Main Board
 
 _Top and bottom_
