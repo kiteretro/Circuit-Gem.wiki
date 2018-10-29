@@ -24,6 +24,7 @@ The following would be REALLY useful to have, and I would not recommend to conti
 
 # The Main Board
 
+_Top and bottom_
 ![](IMAGES/GEM_0.jpg)
 
 # Electronics Guide
@@ -57,19 +58,19 @@ If you have a heat gun, this can make the job a LOT easier, and is what I use ev
 
 A good example is Wermys MintyPi soldering video: https://youtu.be/ux9lXBexw0o?t=745
 
-Prepare the solder pads
+_Prepare the solder pads_
 ![](IMAGES/GEM_3.jpg)
 
-Identify USB pads
+_Identify USB pads_
 ![](IMAGES/GEM_USB_1.jpg)
 
-Place Pi and solder to the USB pads
+_Place Pi and solder to the USB pads_
 ![](IMAGES/GEM_USB_2.jpg)
 
-Solder through the main holes
+_Solder through the main holes_
 ![](IMAGES/GEM_5.jpg)
 
-Completed soldering
+_Completed soldering_
 ![](IMAGES/GEM_6.jpg)
 
 ## 4. First boot
