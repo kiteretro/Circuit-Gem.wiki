@@ -51,6 +51,8 @@ It is not the simplest of methods, and requires good solder and a correct temper
 
 If you have a heat gun, this can make the job a LOT easier, and is what I use every time. After soldering, apply flux to the top and slowly go over with a heatgun watching for the solder to melt (it goes really shiny) and in some cases you see the solder get pulled in to the hole (successfully wicking down to the contact below).
 
+A good example is Wermys MintyPi soldering video: https://youtu.be/ux9lXBexw0o?t=745
+
 Prepare the solder pads
 ![](IMAGES/GEM_3.jpg)
 
