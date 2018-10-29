@@ -13,6 +13,9 @@ The Circuit Gem is a single circuit board that contains all the required power/l
 
 ## The Circuit Gem
 ![GEM](https://i.imgur.com/MLPGtc5.jpg)
+
+![](IMAGES/GEM_COMPLETE.jpg)
+
 * Coming soon
 
 # What can it do?
