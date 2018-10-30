@@ -14,7 +14,19 @@ The Circuit Gem is a single circuit board that contains all the required power/l
 ## The Circuit Gem
 ![GEM](https://i.imgur.com/MLPGtc5.jpg)
 
-* Coming soon
+![](IMAGES/GEM_COMPLETE.jpg) 
+
+* Built-in Raspberry Pi Zero header
+* Built-in GPIO button controller
+* Built-in status LEDs (Power, Charging)
+* Built-in 800mA charger and load balance chip
+* Built-in 3W amplifier
+* Built-in battery monitor
+* Built-in safe shutdown circuit
+* Built-in emergency shutdown circuit
+* Built-in micro USB port
+* Built-in I2S audio chip
+* Built-in SPI LCD connector
 
 # What can it do?
 The Circuit Gem is a miniature single board computer and various software packages can be loaded and run on it. For example raspbian or retropie distributions are good use cases.
