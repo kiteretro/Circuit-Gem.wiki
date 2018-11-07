@@ -18,6 +18,7 @@ The Circuit Gem is a single circuit board that contains all the required power/l
 
 ![](IMAGES/GEM_COMPLETE.jpg) 
 
+* 240x240 1.5" IPS LCD
 * Built-in Raspberry Pi Zero header
 * Built-in GPIO button controller
 * Built-in status LEDs (Power, Charging)
