@@ -111,10 +111,64 @@ _Completed soldering_
 
 5. Solder the speaker
 
-## 4. First boot
+## 4. Testing the solder connections using a multimeter
+
+While after soldering, it would be a good idea to test out that everything soldered correctly by matching the Pi Physical pin to the test pads and measuring for continuity with a multimeter.
+
+<details>
+<summary>Click to expand</summary>
+
+_Pi Zero Physical Pins_
+![](IMAGES/PIZERO.png)
+
+| Phys Pin on Pi | Test Pad | Description |
+| --- | --- | --- |
+| 1 | A | 3.3V |
+| 2 | B | 5V |
+| 3 | C | SDA (NC) |
+| 4 | B | 5V |
+| 5 | D | SCL (NC) |
+| 6 |  | GND |
+| 7 | F | PI_SHDN |
+| 8 | E | TXD (NC) |
+| 9 |  | GND |
+| 10 | G | RXD (NC) |
+| 11 | I | PI_PGOOD |
+| 12 | H | AUD_BCLK |
+| 13 | J | LCD_DC |
+| 14 |  | GND |
+| 15 | L | BTN_R1 |
+| 16 | K | PI_VBAT_MON |
+| 17 | N | 3.3V |
+| 18 | M | LCD_FMARK |
+| 19 | O | LCD_MOSI |
+| 20 |  | GND |
+| 21 | R | LCD_MISO (NC) |
+| 22 | Q | LCD_RESET |
+| 23 | T | LCD_SCK |
+| 24 | S | LCD_CS |
+| 25 |  | GND |
+| 26 | U | BTN_B |
+| 27 | W | BTN_L1 |
+| 28 | V | BTN_DOWN |
+| 29 | X | BTN_MODE |
+| 30 |  | GND |
+| 31 | ZA | BTN_SLEEP |
+| 32 | Z | BTN_UP |
+| 33 | ZC | LCD_BL_PWM |
+| 34 |  | GND |
+| 35 | ZB | AUD_LRCLK |
+| 36 | ZD | BTN_LEFT |
+| 37 | ZF | BTN_A |
+| 38 | ZE | BTN_RIGHT |
+| 39 |  | GND |
+| 40 | Y | AUD_DOUT |
+</details>
+
+## 5. First boot
 Insert pre-imaged SD, add battery/USB, power on.
 
-## 5. Next steps
+## 6. Next steps
 Now that the electronics are tested to be working, the only extra things you might want to do are the back buttons as these require soldering to complete. Most likely you'll want to assemble it into your case!
 
 Case modding: https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide
