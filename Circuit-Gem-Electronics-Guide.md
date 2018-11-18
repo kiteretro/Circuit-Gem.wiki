@@ -111,7 +111,7 @@ _Completed soldering_
 
 5. Solder the speaker
 
-## 4. Testing the solder connections using a multimeter
+## 4. Testing the Solder Connections using a Multimeter
 
 After soldering, it would be a good idea to test out that everything is soldered correctly by matching the Pi Physical pin to the test pads and measuring for continuity with a multimeter. It should beep or read 0 ohms.
 
