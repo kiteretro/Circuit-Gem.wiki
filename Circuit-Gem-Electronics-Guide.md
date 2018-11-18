@@ -122,6 +122,7 @@ _Pi Zero Physical Pins_
 ![](IMAGES/PIZERO.png)
 
 _Pin Mappings_
+
 | Phys Pin on Pi | Test Pad | Description |
 | --- | --- | --- |
 | 1 | A | 3.3V |
