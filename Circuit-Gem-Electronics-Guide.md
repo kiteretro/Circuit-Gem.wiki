@@ -113,7 +113,7 @@ _Completed soldering_
 
 ## 4. Testing the solder connections using a multimeter
 
-While after soldering, it would be a good idea to test out that everything soldered correctly by matching the Pi Physical pin to the test pads and measuring for continuity with a multimeter.
+After soldering, it would be a good idea to test out that everything is soldered correctly by matching the Pi Physical pin to the test pads and measuring for continuity with a multimeter. It should beep or read 0 ohms.
 
 <details>
 <summary>Click to expand</summary>
@@ -121,6 +121,7 @@ While after soldering, it would be a good idea to test out that everything solde
 _Pi Zero Physical Pins_
 ![](IMAGES/PIZERO.png)
 
+_Pin Mappings_
 | Phys Pin on Pi | Test Pad | Description |
 | --- | --- | --- |
 | 1 | A | 3.3V |
