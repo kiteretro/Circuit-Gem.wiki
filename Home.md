@@ -40,10 +40,4 @@ The Circuit Gem is pre-order only, and the pre-order window is opened regularly.
 You can find more information about the previous pre-order process here: https://www.sudomod.com/forum/viewtopic.php?f=38&t=4351 (although this previous order did not include the Circuit Gem)
 
 # Build overview
-Here are the generalised steps to follow:
-
-1. [Test all electronics](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Electronics-Guide)
-2. [Modify the battery](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Battery-Connector)
-2. [Make case modifications](https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide)
-3. Assembly
-4. Play.
+See the [build steps guide](https://github.com/kiteretro/Circuit-Gem/wiki/Step-by-Step-Build) to get started with building.
