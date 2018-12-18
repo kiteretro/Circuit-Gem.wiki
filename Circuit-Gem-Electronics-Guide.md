@@ -34,10 +34,10 @@ The following parts come with the kit, you can change them out if need be but th
 
 # Parts Needed to Complete the Build
 The following are required in order to full complete your build:
-* DC VMU shell (or a customer 3D printed shell of your making)
 * Battery (see section below for recommended batteries)
 * Micro USB cable
 * Micro SD card
+* Shell/casing
 * (Optional): Tactile back buttons _(Note: the software allows you to switch the 'START/SELECT' buttons to become 'X/Y', which means it is possible to have everything mapped without adding extra buttons (because 'START/SELECT' are used a lot less frequently))_
 
 # Batteries
