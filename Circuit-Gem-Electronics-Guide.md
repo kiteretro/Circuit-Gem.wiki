@@ -171,6 +171,4 @@ _Pin Mappings_
 Insert pre-imaged SD, add battery/USB, power on.
 
 ## 6. Next steps
-Now that the electronics are tested to be working, the only extra things you might want to do are the back buttons as these require soldering to complete. Most likely you'll want to assemble it into your case!
-
-Case modding: https://github.com/kiteretro/Circuit-Gem/wiki/Case-Mod-Guide
+Now that the electronics are tested to be working, the only extra things you might want to do are the back buttons as these require soldering to complete.
