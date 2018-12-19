@@ -14,9 +14,7 @@ _PRE-ORDER SIGN UP NOTIFICATION: https://goo.gl/forms/e97uUvPOfUxPWdz82_
 The Circuit Gem is a single circuit board that contains all the required power/logic/io/peripherals to run a Raspberry Pi Zero/W. This makes the Circuit Gem a single board computer capable of running any software designed for the Raspberry Pi. It includes special components designed for portability and ease of use, and so features battery charging and power/shutdown management as well as button input, LCD and audio output. The Circuit Gem is a perfect fit for retro handheld console form factors and they can provide a safe and secure enclosure for the board.
 
 ## The Circuit Gem
-![GEM](https://i.imgur.com/MLPGtc5.jpg)
-
-![](IMAGES/GEM_COMPLETE.jpg) 
+![](IMAGES/GEM_0.jpg) 
 
 * 240x240 1.5" IPS LCD
 * Built-in Raspberry Pi Zero header
