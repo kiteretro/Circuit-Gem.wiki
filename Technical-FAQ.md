@@ -6,7 +6,7 @@ You can use a Raspberry Pi Zero or Raspberry Pi Zero W with the Circuit Gem. The
 
 The buttons are mapped to GPIO inputs on the Pi. _(exact layout forthcoming)_
 
-## How can I test my inputs once the Pi is soldered to the Circuit Gem?
+## How can I test everything once the Pi is soldered on?
 
 A series of marked test points, labeled A-Z (plus 2X and 2Y) are on the front of the PCB. 
 
