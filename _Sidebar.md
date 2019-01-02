@@ -7,7 +7,6 @@
 ## Troubleshooting
 * Running in 'TESTER' mode
 * Troubleshooting (WiFi/LCD/Power/USB)
-## Software Setup
 * Flashing software onto the Pi Zero
 * Updating the software
 ## Hardware (PCBs)
@@ -16,5 +15,5 @@
 ### Electronics Setup
 * [Circuit Gem Electronics Setup](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Electronics-Guide)
 * [Battery Connector Mod](https://github.com/kiteretro/Circuit-Gem/wiki/Circuit-Gem-Battery-Connector)
-## Software Setup
+### Software Setup
 * [Installing PICO-8](https://github.com/kiteretro/Circuit-Gem/wiki/Installing-PICO-8)
