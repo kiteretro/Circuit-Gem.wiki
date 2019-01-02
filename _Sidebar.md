@@ -7,8 +7,8 @@
 ## Troubleshooting
 * Running in 'TESTER' mode
 * Troubleshooting (WiFi/LCD/Power/USB)
-* Flashing software onto the Pi Zero
-* Updating the software
+* [Flashing software onto the Pi Zero](https://github.com/kiteretro/Circuit-Gem/wiki/Flashing-Software-onto-the-Pi-Zero)
+* [Updating the software](https://github.com/kiteretro/Circuit-Gem/wiki/Updating-the-Software)
 ## Hardware (PCBs)
 * Circuit Gem V2.x
 ## Build Guides
