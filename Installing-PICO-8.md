@@ -2,6 +2,8 @@
 _From https://www.lexaloffle.com/pico-8.php:_
 > PICO-8 is a fantasy console for making, sharing and playing tiny games and other computer programs. When you turn it on, the machine greets you with a commandline and simple built-in tools for creating your own cartridges and exploring the PICO-8 cartverse.
 
+[[IMAGES/HUD_PICO8.png]]
+
 # Installing PICO-8
 The following will install PICO-8 and make it launchable from within the main menu. Please follow the steps in order to successfully install it:
 
