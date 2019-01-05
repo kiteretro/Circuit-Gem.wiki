@@ -1,9 +1,5 @@
 Welcome to the Circuit-Gem wiki! This wiki provides all documentation for the Circuit Gem project.
 
-**Available to pre-order here: https://sudomod.com/forum/viewtopic.php?f=38&t=6884**
-
-_NOTE: This wiki is in the process of being built/documented.._
-
 _PRE-ORDER SIGN UP NOTIFICATION: https://goo.gl/forms/e97uUvPOfUxPWdz82_
 
 ![](https://i.imgur.com/ibdWkuw.png) Follow me on Instagram: http://instagram.com/kiteretro
