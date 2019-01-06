@@ -3,7 +3,7 @@
 * [How to build - A step by step](https://github.com/kiteretro/Circuit-Gem/wiki/Step-by-Step-Build)
 * [Technical FAQ](https://github.com/kiteretro/Circuit-Gem/wiki/Technical-FAQ)
 * Known Issues
-* Mode Button Shortcut Keys
+* [Mode Button Shortcut Keys](https://github.com/kiteretro/Circuit-Gem/wiki/Mode-Button-Shortcut-Keys)
 ## Troubleshooting
 * Running in 'TESTER' mode
 * Troubleshooting (WiFi/LCD/Power/USB)

@@ -15,9 +15,9 @@ A series of marked test points, labeled A-Z (plus 2X and 2Y) are on the front of
 Using these test points, you can test connectivity to the Pi for each button input per the table below:
 _(insert table of input mappings here)_
 
-## How do I fit a larger battery?
+## How do I use a larger battery?
 
-Remember: THIS IS COMPLETELY OPTIONAL. Without doing this, you can still easily fit a 450mAh battery in no problem. But with the mod, you can go up to 850mAh. You will need to replace several components and remove several others from the Pi Zero W to make it thinner. _(list of exact components and locations coming soon)_
+Remember: THIS IS COMPLETELY OPTIONAL. Without doing this, you can still easily use a 450mAh battery in no problem. But with the mod, you can go up to 850mAh. You will need to replace several components and remove several others from the Pi Zero W to make it thinner. _(list of exact components and locations coming soon)_
 
 <details>
 <summary>Click to expand and see modification details</summary>
