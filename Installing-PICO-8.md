@@ -5,7 +5,7 @@ _From https://www.lexaloffle.com/pico-8.php:_
 [[IMAGES/HUD_PICO8.png]]
 
 # Installing PICO-8
-The following will install PICO-8 and make it launchable from within the main menu. Please follow the steps in order to successfully install it:
+The following will install PICO-8 and make it launchable. Please follow the steps in order to successfully install it:
 
 1. Buy [PICO-8](https://www.lexaloffle.com/pico-8.php?#getpico8) and download the installation files for the Raspberry Pi (*_raspi.zip)
 2. Insert SD card into your PC and copy the installation zip into the fat32 partition (this is `/boot/*` on the Pi filesystem).
