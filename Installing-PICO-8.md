@@ -13,5 +13,5 @@ The following will install PICO-8 and make it launchable. Please follow the step
 4. Either via SSH, or by pluging in a keyboard and pressing `F4`, run the following:
 5. `cd Circuit-Gem/extras`
 6. `./install_pico-8.sh`
-7. The installation should run and end with `[i] INSTALLATION SUCCESSFUL! PLEASE REBOOT OR RESTART ES TO TAKE EFFECT`
+7. The installation should run and end with `[i] INSTALLATION SUCCESSFUL! PLEASE REBOOT OR RESTART TO TAKE EFFECT`
 8. `sudo reboot` to restart
