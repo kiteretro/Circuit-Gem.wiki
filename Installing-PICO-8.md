@@ -10,7 +10,7 @@ The following will install PICO-8 and make it launchable. Please follow the step
 1. Buy [PICO-8](https://www.lexaloffle.com/pico-8.php?#getpico8) and download the installation files for the Raspberry Pi (*_raspi.zip)
 2. Insert SD card into your PC and copy the installation zip into the fat32 partition (this is `/boot/*` on the Pi filesystem).
 3. Insert SD card into Pi and power on
-4. Either via SSH, or by pluging in a keyboard and pressing `F4` (to exit ES), run the following:
+4. Either via SSH, or by pluging in a keyboard and pressing `F4`, run the following:
 5. `cd Circuit-Gem/extras`
 6. `./install_pico-8.sh`
 7. The installation should run and end with `[i] INSTALLATION SUCCESSFUL! PLEASE REBOOT OR RESTART ES TO TAKE EFFECT`
