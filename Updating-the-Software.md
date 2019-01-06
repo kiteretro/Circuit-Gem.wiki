@@ -10,8 +10,8 @@ Enabling SSH allows you to log in to the Pi remotely (e.g. using PuTTY)
 7. Press LEFT (to select the 'ENABLE' button) and then press 'MODE' to select
 8. Press RIGHT twice (to get to 'EXIT/BACK' button) and then press 'MODE' to select
 
-# Updating the Circuit Sword software
-The installation includes an update script! This will perform the necessary actions to pull latest changes and apply them to your running installation.
+# Updating the Circuit Gem software
+The installation includes an update script. This will perform the necessary actions to pull latest changes and apply them to your running installation.
 
 1. Enable WIFI and SSH
 2. SSH into Pi
