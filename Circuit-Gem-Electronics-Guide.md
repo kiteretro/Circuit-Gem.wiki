@@ -118,6 +118,7 @@ After soldering, it would be a good idea to test out that everything is soldered
 <summary>Click to expand</summary>
 
 _Pi Zero Physical Pins_
+
 ![](IMAGES/PIZERO.png)
 
 _Pin Mappings_
