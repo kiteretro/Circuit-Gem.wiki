@@ -20,7 +20,7 @@
 
 11. Plug in the LCD then the Micro USB cable. Turn the power switch “ON” and wait for the backlight to come on
 
-12. Download the Circuit Gem Software then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
+12. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
 13. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
 
