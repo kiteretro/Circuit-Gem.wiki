@@ -1,10 +1,10 @@
-1. Turn the power switch “OFF” then plug a Micro USB cable into the Circuit Gem and check that the “PG” LED comes on
+1. Turn the power switch "OFF" then plug a Micro USB cable into the Circuit Gem and check that the "PG" LED comes on
 
-2. Turn the power switch “ON” and check that the status LEDs come on then turn the power switch “OFF”
+2. Turn the power switch "ON" and check that the status LEDs come on then turn the power switch "OFF"
 
 3. Unplug the Micro USB cable then plug in the battery (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT GEM)
 
-4. Turn the power switch “ON” and check that the status LEDs come on
+4. Turn the power switch "ON" and check that the status LEDs come on
 
 5. Plug in the Micro USB cable and check that the "CHRG" and "PG" LEDs come on
 
@@ -18,7 +18,7 @@
 
 10. Solder the speaker to the Circuit Gem then stick it to the Raspberry Pi Zero using double-sided tape
 
-11. Plug in the LCD then the Micro USB cable. Turn the power switch “ON” and wait for the backlight to come on
+11. Plug in the LCD then the Micro USB cable. Turn the power switch "ON" and wait for the backlight to come on
 
 12. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
@@ -26,4 +26,4 @@
 
 14. Turn the power switch "OFF" and wait for the configuration menu to appear
 
-15. Press the “sleep” button and wait for the Circuit Gem to shut down
+15. Press the "sleep" button and wait for the Circuit Gem to shut down
