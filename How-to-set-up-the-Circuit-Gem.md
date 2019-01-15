@@ -1,3 +1,4 @@
+_Click_ ⯈ _to expand_
 1. Turn the power switch "OFF" then plug a Micro USB cable into the Circuit Gem and check that the "PG" LED comes on
 
 2. Turn the power switch "ON" and check that the status LEDs come on then turn the power switch "OFF"
