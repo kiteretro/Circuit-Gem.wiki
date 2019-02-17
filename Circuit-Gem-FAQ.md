@@ -25,5 +25,11 @@ network={
 3. Press `CTRL` and `X` then press `ENTER` to save
 4. Run the command `sudo reboot`
 
+## How do I solder the wire to the battery?
+1. Carefully remove the tape from the end of the battery and unfold the tabs so that you can see the solder points
+2. Carefully unsolder the existing wires
+3. Carefully solder the new wires
+4. Carefully reassemble
+
 ## Can’t find the answer you’re looking for?
 Check out the [support forum](https://www.sudomod.com/forum/viewforum.php?f=51) or e-mail kite@kitesitemshop.com
