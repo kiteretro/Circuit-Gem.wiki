@@ -16,14 +16,16 @@
 
 9. Solder the Raspberry Pi Zero’s GPIO holes ensuring that the solder melts into the holes and connects to the tinned solder pads. This is achieved by using a healthy amount of solder and holding the soldering iron on the hole for at least 10 seconds
 
-10. Solder the speaker to the Circuit Gem then stick it to the Raspberry Pi Zero using double-sided tape
+10. Using a multimeter, check the resistance of the speaker reads between 7-10 Ohms
 
-11. Plug in the LCD then the Micro USB cable. Turn the power switch "ON" and wait for the backlight to come on
+11. Solder the speaker to the Circuit Gem then stick it to the Raspberry Pi Zero using double-sided tape
 
-12. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem/releases) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
+12. Plug in the LCD then the Micro USB cable. Turn the power switch "ON" and wait for the backlight to come on
 
-13. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
+13. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem/releases) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
-14. Turn the power switch "OFF" and wait for the configuration menu to appear
+14. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
 
-15. Press the "sleep" button and wait for the Circuit Gem to shut down
+15. Turn the power switch "OFF" and wait for the configuration menu to appear
+
+16. Press the "sleep" button and wait for the Circuit Gem to shut down
