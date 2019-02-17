@@ -47,7 +47,7 @@ _Click_ ⯈ _to expand_
 <br />
 
 <details>
-<summary>10. Using a multimeter, check the resistance of the speaker reads between 7-10 Ohms
+<summary>10. Using a multimeter check that the resistance of the speaker reads between 7-10 Ohms
 </summary>
 <br />
 [[IMAGES/GEM/10.jpg]]
@@ -66,7 +66,7 @@ _Click_ ⯈ _to expand_
 
 13. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem/releases) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
-14. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
+14. Insert the SD card then turn the power switch "ON". The first boot will take around 60 seconds. Once fully booted check that all of the tests have passed
 
 15. Turn the power switch "OFF" and wait for the configuration menu to appear
 
