@@ -1,3 +1,5 @@
+_Click_ ⯈ _to expand_
+
 1. Turn the power switch "OFF" then plug a Micro USB cable into the Circuit Gem and check that the "PG" LED comes on
 
 2. Turn the power switch "ON" and check that the status LEDs come on then turn the power switch "OFF"
@@ -8,17 +10,57 @@
 
 5. Plug in the Micro USB cable and check that the "CHRG" and "PG" LEDs come on
 
-6. Cover the exposed metal of the Raspberry Pi Zero’s Micro USB port using 2 pieces of Kapton tape then tin the solder pads
+<details>
+<summary>6. Cover the exposed metal of the Raspberry Pi Zero’s Micro USB port using 2 pieces of Kapton tape then tin the solder pads
+</summary>
+<br />
+[[IMAGES/GEM/6.jpg]]
+</details>
 
-7. Lightly tin the Circuit Gem’s solder pads using a tiny amount of solder
+<br />
 
-8. Place the Raspberry Pi Zero onto the lightly tinned solder pads then solder the Micro USB port’s solder pads
+<details>
+<summary>7. Lightly tin the Circuit Gem’s solder pads using a tiny amount of solder
+</summary>
+<br />
+[[IMAGES/GEM/7.jpg]]
+</details>
 
-9. Solder the Raspberry Pi Zero’s GPIO holes ensuring that the solder melts into the holes and connects to the tinned solder pads. This is achieved by using a healthy amount of solder and holding the soldering iron on the hole for at least 10 seconds
+<br />
 
-10. Using a multimeter, check the resistance of the speaker reads between 7-10 Ohms
+<details>
+<summary>8. Place the Raspberry Pi Zero onto the lightly tinned solder pads then solder the Micro USB port’s solder pads
+</summary>
+<br />
+[[IMAGES/GEM/8.jpg]]
+</details>
 
-11. Solder the speaker to the Circuit Gem then stick it to the Raspberry Pi Zero using double-sided tape
+<br />
+
+<details>
+<summary>9. Solder the Raspberry Pi Zero’s GPIO holes ensuring that the solder melts into the holes and connects to the tinned solder pads. This is achieved by using a healthy amount of solder and holding the soldering iron on the hole for at least 10 seconds
+</summary>
+<br />
+[[IMAGES/GEM/9.jpg]]
+</details>
+
+<br />
+
+<details>
+<summary>10. Using a multimeter, check the resistance of the speaker reads between 7-10 Ohms
+</summary>
+<br />
+[[IMAGES/GEM/10.jpg]]
+</details>
+
+<br />
+
+<details>
+<summary>11. Solder the speaker to the Circuit Gem then stick it to the Raspberry Pi Zero using double-sided tape
+</summary>
+<br />
+[[IMAGES/GEM/11.jpg]]
+</details>
 
 12. Plug in the LCD then the Micro USB cable. Turn the power switch "ON" and wait for the backlight to come on
 
