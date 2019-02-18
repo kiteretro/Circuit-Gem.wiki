@@ -40,6 +40,7 @@ Soldering the GPIO pins pf the Raspberry Pi can be difficult. The Circuit Gem ha
 <summary>Circuit Gem test pads labelled below
 </summary>
 <br />
+
 _Pi Zero Physical Pins_
 
 ![](IMAGES/PIZERO.png)
