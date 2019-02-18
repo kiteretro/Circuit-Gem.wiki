@@ -41,11 +41,11 @@ Soldering the GPIO pins pf the Raspberry Pi can be difficult. The Circuit Gem ha
 </summary>
 <br />
 
-_Pi Zero Physical Pins_
+_Raspberry Pi Zero Physical Pins_
 
 ![](IMAGES/PIZERO.png)
 
-_Pin Mapping_
+_Pin to Test Pad Mapping_
 
 | Physical pin | Test Pad | Description |
 | --- | --- | --- |
