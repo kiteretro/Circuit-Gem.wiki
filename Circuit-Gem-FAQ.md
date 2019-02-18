@@ -47,7 +47,7 @@ _Raspberry Pi Zero Physical Pins_
 
 _Pin to Test Pad Mapping_
 
-| Physical pin | Test Pad | Description |
+| Physical Pin | Test Pad | Description |
 | --- | --- | --- |
 | 1 | A | 3.3V |
 | 2 | B | 5V |
