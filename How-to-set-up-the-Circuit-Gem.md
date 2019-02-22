@@ -29,7 +29,7 @@ _Click_ ⯈ _to expand_
 <br />
 
 <details>
-<summary>8. Place the Raspberry Pi Zero onto the lightly tinned solder pads then solder the Micro USB port’s solder pads
+<summary>8. Place the Raspberry Pi Zero onto the lightly tinned solder pads so that the holes line up then solder the Micro USB port’s solder pads
 </summary>
 <br />
 [[IMAGES/GEM/8.jpg]]
