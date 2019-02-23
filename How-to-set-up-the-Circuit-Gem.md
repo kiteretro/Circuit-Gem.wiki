@@ -66,7 +66,7 @@ _Click_ ⯈ _to expand_
 
 13. Download the [Circuit Gem Software](https://github.com/kiteretro/Circuit-Gem/releases) then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
 
-14. Insert the SD card then turn the power switch "ON". The first boot will take around 60 seconds. Once fully booted check that all of the tests have passed
+14. Insert the SD card then turn the power switch "ON". The first boot will take around 60 seconds. Once fully booted check that all of the tests have passed: "GPIO SHDN" should read "OFF" and when the power switch is "OFF" the Circuit Gem will immediately turn off.
 
 15. Turn the power switch "OFF" and wait for the configuration menu to appear
 
