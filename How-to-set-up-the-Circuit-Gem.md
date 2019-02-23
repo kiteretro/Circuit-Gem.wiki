@@ -4,7 +4,7 @@ _Click_ ⯈ _to expand_
 
 2. Turn the power switch "ON" and check that the status LEDs come on then turn the power switch "OFF"
 
-3. Unplug the Micro USB cable then plug in the battery (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT GEM)
+3. Unplug the Micro USB cable then plug in the battery ([450mAh 403035](https://www.aliexpress.com/wholesale?SearchText=403035)) ([850mAh 482953](https://www.aliexpress.com/wholesale?SearchText=482953)) (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT GEM)
 
 4. Turn the power switch "ON" and check that the status LEDs come on
 
