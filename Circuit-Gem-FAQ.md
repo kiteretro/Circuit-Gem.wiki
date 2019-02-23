@@ -41,54 +41,8 @@ Soldering the GPIO pins pf the Raspberry Pi can be difficult. The Circuit Gem ha
 </summary>
 <br />
 
-_Raspberry Pi Zero Physical Pins_
-
 ![](IMAGES/PIZERO.png)
 
-_Pin to Test Pad Mapping_
-
-| Physical Pin | Test Pad | Description |
-| --- | --- | --- |
-| 1 | A | 3.3V |
-| 2 | B | 5V |
-| 3 | C | SDA (NC) |
-| 4 | B | 5V |
-| 5 | D | SCL (NC) |
-| 6 |  | GND |
-| 7 | F | PI_SHDN |
-| 8 | E | TXD (NC) |
-| 9 |  | GND |
-| 10 | G | RXD (NC) |
-| 11 | I | PI_PGOOD |
-| 12 | H | AUD_BCLK |
-| 13 | J | LCD_DC |
-| 14 |  | GND |
-| 15 | L | BTN_R1 |
-| 16 | K | PI_VBAT_MON |
-| 17 | N | 3.3V |
-| 18 | M | LCD_FMARK |
-| 19 | O | LCD_MOSI |
-| 20 |  | GND |
-| 21 | R | LCD_MISO (NC) |
-| 22 | Q | LCD_RESET |
-| 23 | T | LCD_SCK |
-| 24 | S | LCD_CS |
-| 25 |  | GND |
-| 26 | U | BTN_B |
-| 27 | W | BTN_L1 |
-| 28 | V | BTN_DOWN |
-| 29 | X | BTN_MODE |
-| 30 |  | GND |
-| 31 | ZA | BTN_SLEEP |
-| 32 | Z | BTN_UP |
-| 33 | ZC | LCD_BL_PWM |
-| 34 |  | GND |
-| 35 | ZB | AUD_LRCLK |
-| 36 | ZD | BTN_LEFT |
-| 37 | ZF | BTN_A |
-| 38 | ZE | BTN_RIGHT |
-| 39 |  | GND |
-| 40 | Y | AUD_DOUT |
 <br />
 </details>
 
