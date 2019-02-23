@@ -38,7 +38,7 @@ _Click_ ⯈ _to expand_
 <br />
 
 <details>
-<summary>9. Solder the Raspberry Pi Zero’s GPIO holes ensuring that the solder melts into the holes and connects to the tinned solder pads. This is achieved by using a healthy amount of solder and holding the soldering iron on the hole for at least 10 seconds
+<summary>9. Solder the Raspberry Pi Zero’s GPIO holes ensuring that the solder melts into the holes and connects to the tinned solder pads. This is achieved by using a healthy amount of solder and holding the soldering iron on the hole for at least 10 seconds. (WARNING: ONCE SOLDERED DO NOT TRY AND UNSOLDER OR REMOVE THE RASPBERRY PI ZERO)
 </summary>
 <br />
 [[IMAGES/GEM/9.jpg]]
