@@ -60,6 +60,8 @@ _Click_ ⯈ _to expand_
 </summary>
 <br />
 [[IMAGES/GEM/11.jpg]]
+
+Note: Replacement speaker example: [Aliexpress](https://www.aliexpress.com/item/JCD-New-Loud-Speaker-Buzzer-Ringer-With-Flex-Cable-Replacement-Parts-For-Nokia-N73-Loud-Speaker/32960255984.html)
 </details>
 
 12. Plug in the LCD then the Micro USB cable. Turn the power switch "ON" and wait for the backlight to come on
