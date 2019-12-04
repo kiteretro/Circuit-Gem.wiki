@@ -51,6 +51,7 @@ _Click_ ⯈ _to expand_
 </summary>
 <br />
 [[IMAGES/GEM/10.jpg]]
+Note that if the speaker does not measure anything, it is faulty. Replacements can be found by searching for 'N73 speaker' (e.g. https://www.aliexpress.com/item/32801065227.html)
 </details>
 
 <br />
